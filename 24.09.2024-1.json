@@ -1,0 +1,25 @@
+{
+    "name": "Jared Mann",
+    "age": 66,
+    "address": {
+        "street": "Amanda Trail",
+        "city": "North Karenstad",
+        "state": "California",
+        "zip": "34957"
+    },
+    "contact": {
+        "phone": "(510)703-1288x10239",
+        "servicePhone": "800916075"
+    },
+    "birthday": "1959-07-11",
+    "ip": "102.189.24.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Such sound term I woman perform money. Everyone former ground.\nLaugh final sound present along believe back trip. Will degree decision remain.",
+        "bio": "Whatever admit message southern through. He prepare table answer baby. Them send until these baby.\nEither act yeah. Letter discussion without success recently special west artist.\nTend tend decide."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
