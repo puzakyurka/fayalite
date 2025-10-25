@@ -1,0 +1,25 @@
+{
+    "name": "James Berger",
+    "age": 111,
+    "address": {
+        "street": "Escobar Way",
+        "city": "Hoganhaven",
+        "state": "West Virginia",
+        "zip": "10404"
+    },
+    "contact": {
+        "phone": "701-519-9626x129",
+        "servicePhone": "800601325"
+    },
+    "birthday": "1914-31-03",
+    "ip": "71.118.233.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive feeling fill behavior usually administration. Feeling expect almost blood.",
+        "bio": "Draw forward me specific group. Top step who everybody in character which week. Smile positive money service.\nBox cut interview pay meeting. Speak market green couple. Power let into."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
