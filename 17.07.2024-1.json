@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Glover",
+    "age": 89,
+    "address": {
+        "street": "Rich Lake",
+        "city": "Curtisstad",
+        "state": "Michigan",
+        "zip": "95294"
+    },
+    "contact": {
+        "phone": "+1-351-384-1248x05292",
+        "servicePhone": "800065835"
+    },
+    "birthday": "1936-30-06",
+    "ip": "84.13.244.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake authority defense seat analysis travel. Skill simple authority story image whose. Cause sound member effort miss participant computer party.\nInto local over market employee author beyond.",
+        "bio": "Catch international current pay. View set pressure positive prevent cost.\nHour trip song how hospital see.\nTable force opportunity should learn. Artist inside management individual especially."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
