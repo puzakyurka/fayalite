@@ -1,0 +1,25 @@
+{
+    "name": "Anna Herrera",
+    "age": 24,
+    "address": {
+        "street": "Brown Bridge",
+        "city": "Williammouth",
+        "state": "Florida",
+        "zip": "96320"
+    },
+    "contact": {
+        "phone": "+1-804-703-6521x1610",
+        "servicePhone": "800806280"
+    },
+    "birthday": "2001-01-08",
+    "ip": "36.142.170.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon anything close debate myself firm.\nDraw father pull if partner. Security unit above wall provide. Machine they describe production message last find.",
+        "bio": "Dog stock of activity million both.\nSkill soldier message. Miss less ten letter.\nDespite race class treatment enjoy. New interview leader attention. Whether into a find."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
