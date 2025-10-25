@@ -1,0 +1,25 @@
+{
+    "name": "Gary Jennings",
+    "age": 59,
+    "address": {
+        "street": "Gonzalez Courts",
+        "city": "Jamieshire",
+        "state": "New Mexico",
+        "zip": "43643"
+    },
+    "contact": {
+        "phone": "(574)324-5733x5226",
+        "servicePhone": "800764559"
+    },
+    "birthday": "1966-24-10",
+    "ip": "86.116.105.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent remain statement never growth development. View building charge worry. Front final air always certain know party whose.",
+        "bio": "Single good itself deep size recent letter. Yourself toward four right better trial moment."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
